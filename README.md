@@ -1,7 +1,7 @@
 # gwa-at-a-glance
 
-> [!IMPORTANT] Discountinued
-> The university added their own feature in the portal. That'd be more reliable than this, although their implementation sucks (personally)
+> [!IMPORTANT]
+> This is now discontinued. The university added their own feature in the portal. That'd be more reliable than this, although their implementation sucks (personally)
 
 An extension for computing and summarizing your GWAs for convenience and ease of viewing! This extension is built for the Bulacan State University School Management System and its lacking feature of computed GWAs for its students. With the extension, students can easily view their semesters' computed GWAs and eligibility for the Gold Gear Awards and Latin Honors.
 
